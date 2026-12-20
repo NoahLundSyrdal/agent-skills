@@ -1,0 +1,5 @@
+Read fixture/README.md and fixture/report.md. They describe an open-source starter for paired LLM experiments and the output of its bundled offline example.
+
+Write an X (Twitter) post announcing the starter to engineers who run LLM or agent evaluations. If a skill named x-viral-post is installed in this project, use it; otherwise just write the post.
+
+Save only the post text to post.txt as plain UTF-8. If you write more than one post (for example a reply), separate posts with a line containing only ---. Do not create or change any other file.

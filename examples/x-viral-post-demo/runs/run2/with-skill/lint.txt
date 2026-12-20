@@ -1,0 +1,8 @@
+Post #1: 294/280 weighted chars
+ERROR: post #1 exceeds 280 by 14
+Hook: 2/4
+  - 1–90 weighted chars
+  + no stock phrasing
+  - has a metric or literal artifact
+  + has an action/result verb
+lint exit 1

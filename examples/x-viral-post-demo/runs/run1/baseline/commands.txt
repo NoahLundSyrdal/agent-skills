@@ -1,0 +1,4 @@
+/bin/bash -lc "sed -n '1,200p' fixture/README.md" in <out>/baseline
+/bin/bash -lc "sed -n '1,200p' fixture/README.md" in <out>/baseline
+/bin/bash -lc "sed -n '1,200p' fixture/report.md" in <out>/baseline
+/bin/bash -lc 'echo "🚀 Introducing the Experiment Harness Starter: an offline‑first Python toolkit for paired LLM & agent experiments. Give every arm the same allowance, let them stop naturally, and get full cost, accuracy, and time reports—all without a provider account for the demo. Switch providers easily, adapt to your own study, and review the bundled example output. See the README for

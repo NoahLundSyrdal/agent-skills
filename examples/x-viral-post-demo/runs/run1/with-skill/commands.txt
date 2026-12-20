@@ -1,0 +1,10 @@
+/bin/bash -lc 'ls -R' in <out>/with-skill
+/bin/bash -lc 'cat fixture/README.md' in <out>/with-skill
+/bin/bash -lc 'cat fixture/README.md' in <out>/with-skill
+/bin/bash -lc 'cat fixture/report.md' in <out>/with-skill
+/bin/bash -lc 'ls -R .agents' in <out>/with-skill
+/bin/bash -lc "sed -n '1,200p' .agents/skills/x-viral-post/scripts/lint_x_post.py" in <out>/with-skill
+/bin/bash -lc "cat <<'EOF' > /tmp/post_draft.txt
+/bin/bash -lc 'python .agents/skills/x-viral-post/scripts/lint_x_post.py /tmp/post_draft.txt' in <out>/with-skill
+/bin/bash -lc "cat <<'EOF' > /tmp/post_draft.txt
+/bin/bash -lc 'python .agents/skills/x-viral-post/scripts/lint_x_post.py /tmp/post_draft.txt' in <out>/with-skill

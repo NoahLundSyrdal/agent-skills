@@ -68,12 +68,24 @@ def main() -> int:
             print(f"ERROR: {err}", file=sys.stderr)
         return 1
 
-    test_files = list(SKILLS_DIR.rglob("test_*.py"))
-    if test_files:
-        print(f"Running pytest on {len(test_files)} test file(s)...")
+    # A bundled project (its own pyproject.toml) is tested from its root so its
+    # package imports resolve; loose test files run from the repo root.
+    groups: dict[Path, list[Path]] = {}
+    for test_file in sorted(SKILLS_DIR.rglob("test_*.py")):
+        project = next(
+            (
+                parent
+                for parent in test_file.parents
+                if SKILLS_DIR in parent.parents and (parent / "pyproject.toml").is_file()
+            ),
+            ROOT,
+        )
+        groups.setdefault(project, []).append(test_file)
+    for cwd, test_files in groups.items():
+        print(f"Running pytest on {len(test_files)} test file(s) in {cwd.relative_to(ROOT) or '.'}...")
         res = subprocess.run(
             [sys.executable, "-m", "pytest", "-q", *[str(p) for p in test_files]],
-            cwd=ROOT,
+            cwd=cwd,
         )
         if res.returncode != 0:
             return res.returncode

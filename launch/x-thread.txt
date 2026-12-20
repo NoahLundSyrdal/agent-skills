@@ -1,0 +1,29 @@
+Shipped 17 skills for coding agents. Each is a Markdown procedure you can read.
+
+One command installs one. I checked that Devin CLI, Claude Code and Codex list it after install. Cursor: files land, discovery not verified.
+
+Not shown yet: that it makes a model better.
+---
+Install one, from your project root (Node 22.20+):
+
+npx skills add NoahLundSyrdal/agent-skills --skill exitcheck -a claude-code -y
+
+Expected: .claude/skills/exitcheck/SKILL.md plus a skills-lock.json pinning the commit.
+
+https://github.com/NoahLundSyrdal/agent-skills
+---
+I ran the before/after demo and it did not win.
+
+Same prompt, Codex CLI + local gpt-oss:20b, 2 runs per arm, scored by the 280-char linter:
+without the skill: 409 fail, 280 pass
+with x-viral-post: no post saved, 294 fail
+
+Runs are in examples/. No hosted model tested yet.
+---
+What's inside: exitcheck (no "done" without a diff and test receipt), fair-eval and a paired-experiment harness that runs offline, pr-arch-guard, debug-bisect, a README linter, and 4 adapted community skills with upstream commits and licenses.
+
+44 tests, stdlib scripts.
+---
+If you rerun the demo with a hosted model, send me the agent, model and both post.txt files, whichever way it goes. I'll add the run to the repo.
+
+Which skill misfires for you, and on what prompt?

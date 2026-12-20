@@ -1,0 +1,3 @@
+/bin/bash -lc "sed -n '1,200p' fixture/README.md" in <out>/baseline
+/bin/bash -lc "sed -n '1,200p' fixture/report.md" in <out>/baseline
+/bin/bash -lc 'echo "🚀 Introducing Experiment Harness Starter: an offline-first, zero‑account Python framework for paired LLM & agent experiments. Measure real token use, cost, accuracy, & wall‑clock without provider fees. Run demos, resume, compare, and publish results in minutes. 🎯 #LLM #AI #Eval" > post.txt' in <out>/baseline

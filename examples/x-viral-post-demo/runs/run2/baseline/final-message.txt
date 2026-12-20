@@ -1,0 +1,1 @@
+🚀 Introducing Experiment Harness Starter: an offline‑first, zero‑account Python framework for paired LLM & agent experiments. Measure real token use, cost, accuracy, and wall‑clock without provider fees. Run demos, resume, compare, and publish results in minutes. 🎯 #LLM #AI #Eval
