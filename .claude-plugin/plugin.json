@@ -1,0 +1,11 @@
+{
+  "name": "agent-skills",
+  "version": "1.0.0",
+  "description": "Research-backed and curated skills for AI coding agents (Devin, Claude Code, Codex, Cursor)",
+  "author": {
+    "name": "Noah Syrdal",
+    "url": "https://noahsyrdal.com"
+  },
+  "repository": "https://github.com/NoahLundSyrdal/agent-skills",
+  "license": "MIT"
+}
