@@ -2,7 +2,7 @@
 
 Give your coding agent a procedure you can read, not another vague prompt.
 
-Twelve inspectable `SKILL.md` playbooks for **Devin, Claude Code, Codex, and Cursor** — combining four original research-backed skills with stdlib helper scripts, four engineering workflow skills, and four curated community skills with full upstream attribution.
+Fifteen inspectable `SKILL.md` playbooks for **Devin, Claude Code, Codex, and Cursor**: research-backed originals, engineering workflows, technical writing and launches on X, and curated community skills with upstream attribution.
 
 ## Quick start
 
@@ -12,7 +12,7 @@ Install a single skill into your project checkout (requires Node.js 22.20+ for t
 npx skills add NoahLundSyrdal/agent-skills --skill exitcheck -a devin -a claude-code -a codex -a cursor
 ```
 
-Or install all twelve:
+Or install all fifteen:
 
 ```sh
 npx skills add NoahLundSyrdal/agent-skills -a devin -a claude-code -a codex -a cursor
@@ -39,6 +39,14 @@ No Node or installer needed: copy any `skills/<name>/` directory into `.agents/s
 | [`zero-fluff-readme`](skills/zero-fluff-readme/SKILL.md) | Writing or rewriting a repo README for launch | Verified commands, real numbers, architecture diagram, and [`lint_readme.py`](skills/zero-fluff-readme/scripts/lint_readme.py) to catch AI-slop clichés and broken links |
 | [`deep-sota-teardown`](skills/deep-sota-teardown/SKILL.md) | Comparing your tool against SOTA / competitors | Isolation/architecture trace, matched benchmarks, dated pricing, GitHub Issue pain-point mining, ranked roadmap |
 | [`ship-hardener`](skills/ship-hardener/SKILL.md) | Pre-launch hardening of a prototype repo | Edge-case tests, secret/security scan, packaging/CI check, license audit, one-command clean repro |
+
+### Technical writing and launches on X
+
+| Skill | Trigger | Output / helper script |
+| --- | --- | --- |
+| [`x-viral-post`](skills/x-viral-post/SKILL.md) | Turn a repo, PR, benchmark, or research finding into a post | Proof-first post or short thread, [ranking sources](skills/x-viral-post/references/distribution.md), and a tested [draft linter](skills/x-viral-post/scripts/lint_x_post.py) |
+| [`x-launch-kit`](skills/x-launch-kit/SKILL.md) | Launch an OSS project or developer product | Demo spec, main post, proof reply, first-hour response plan, and a quote-post follow-up |
+| [`x-post-teardown`](skills/x-post-teardown/SKILL.md) | Examine a post that took off and rewrite your draft | Evidence vs. hypotheses, then Demo/Proof, Contrarian Data, and Builder Story drafts |
 
 ### Curated & adapted community skills
 
