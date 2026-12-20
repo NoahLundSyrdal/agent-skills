@@ -1,0 +1,6 @@
+/bin/bash -c 'ls -R .' in <out>/with-skill
+/bin/bash -c 'cat fixture/README.md' in <out>/with-skill
+/bin/bash -c "sed -n '1,200p' fixture/README.md" in <out>/with-skill
+/bin/bash -c "sed -n '1,200p' fixture/report.md" in <out>/with-skill
+/bin/bash -c 'cat skills-lock.json' in <out>/with-skill
+/bin/bash -c "bash -lc 'cat <<EOF > post.txt

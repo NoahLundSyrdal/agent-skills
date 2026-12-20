@@ -1,0 +1,1 @@
+🚀 Introducing Experiment Harness Starter – an offline‑first, Python starter for paired LLM experiments. Run fully locally, no API keys for demos, fair allowance, built‑in cost & accuracy metrics, checkpointing & resumable runs. Perfect for engineers doing LLM or agent evaluation. #AI #ML #LLM
